@@ -1,0 +1,57 @@
+<div class="row">
+   <div class="row">
+    <!-- Interpolation -->
+    <div class="col-3">
+        <p>{{title}}</p>
+    </div>
+    <div class="col-3">
+        <p>{{Name}}</p>
+    </div>
+    <div class="col-3" style="display: none;">
+        <p>{{Version}}</p>
+    </div>
+    <div class="col-3">
+        <p>{{ChangedDate}}</p>
+    </div>
+    <!-- Property Binding -->
+     <div class="row">
+      <div class="col-3">
+        <input type="text" [value]="Name" class="form-control"/>
+      </div>
+      <div class="col-3">
+        <input [type]="inputType"/>
+      </div>
+     </div>
+
+     <!-- Two way Data Binding -->
+      <div class="row">
+        <div class="col-3">
+          <select [(ngModel)] = 'selectedvalue'>
+            <option value="a">a</option>
+            <option value="b">b</option>
+            <option value="c">c</option>
+            <option value="d">d</option>
+          </select>
+        </div>
+        <div class="col-3">
+          <input type="text" [(ngModel)]="Name"/>
+        </div>        
+      </div>
+      <!-- Event Binding -->
+      <div class="row">
+        <div class="col-3">
+            <button class="btn btn-success" (click)="Showsomemessage()">Alert</button>
+        </div>
+        <div class="col-3">
+          <button class="btn btn-cancel" (click)="Showsomemessageonclick('I am deleting')">Cancel</button>
+        </div>
+      </div>
+
+</div>
+
+<div class="col-12">
+        <app-sol-create-update></app-sol-create-update>
+    </div>
+
+</div>
+  
